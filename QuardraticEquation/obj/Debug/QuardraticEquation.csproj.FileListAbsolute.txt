@@ -1,0 +1,8 @@
+C:\Users\Молодой человек\Documents\с#\QuardraticEquation\QuardraticEquation\bin\Debug\QuardraticEquation.exe.config
+C:\Users\Молодой человек\Documents\с#\QuardraticEquation\QuardraticEquation\bin\Debug\QuardraticEquation.exe
+C:\Users\Молодой человек\Documents\с#\QuardraticEquation\QuardraticEquation\bin\Debug\QuardraticEquation.pdb
+C:\Users\Молодой человек\Documents\с#\QuardraticEquation\QuardraticEquation\obj\Debug\QuardraticEquation.csproj.AssemblyReference.cache
+C:\Users\Молодой человек\Documents\с#\QuardraticEquation\QuardraticEquation\obj\Debug\QuardraticEquation.csproj.CoreCompileInputs.cache
+C:\Users\Молодой человек\Documents\с#\QuardraticEquation\QuardraticEquation\obj\Debug\QuardraticEquation.exe
+C:\Users\Молодой человек\Documents\с#\QuardraticEquation\QuardraticEquation\obj\Debug\QuardraticEquation.pdb
+C:\Users\Молодой человек\Documents\с#\QuardraticEquation\QuardraticEquation\obj\Debug\QuardraticEquation.exe.config
